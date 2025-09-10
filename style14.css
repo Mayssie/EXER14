@@ -1,0 +1,73 @@
+body{
+    margin: 0;
+    font-family: 'poppins',sans-serif;
+    background-color: rgb(248, 247, 244);
+}
+.main{
+    border: 1px solid white;
+    border-radius:10px;
+    padding: 20px;
+}
+.logo{
+    width: 250px;
+    margin-bottom: 30px;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+h1{
+    margin-left: 30px;
+    margin-bottom: 30px;
+    font-size: 70px;
+    font-weight:bolder;
+    line-height: 1.2;
+}
+.creative{
+    color: rgb(29, 27, 126);
+}
+
+.leftcard{
+    float: left;
+    width: 40%;
+    margin-left: 30px;
+}
+.flower{
+    width: 250px;
+    height:200px;
+}
+.beauty{
+    font-weight: bold;
+   margin: 10px 0;
+}
+.rightcard{
+    float: right;
+    width: 40%;
+    margin-right: 30px;
+}
+
+.construct{
+    width: 250px;
+    height:200px;
+}
+
+.construction{
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.leftcard p, .rightcard p{
+    font-size: small;
+    line-height: 1.6;
+    margin:0;
+}
+
+footer{
+    text-align: right;
+    margin: 50px 20px;
+}
+footer p {
+color: rgb(29,27, 126);
+font-weight: 500;
+}
+
+
+
